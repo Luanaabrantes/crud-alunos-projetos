@@ -1,0 +1,17 @@
+@url = http://localhost:3000
+
+### Listar vínculos
+GET {{url}}/alunos-projetos
+
+### Vincular aluno ao projeto
+POST {{url}}/alunos-projetos
+Content-Type: application/json
+
+{
+  "aluno_id": 1,
+  "projeto_id": 1,
+  "atividade": "Desenvolvedora Back-End"
+}
+
+### Remover vínculo
+DELETE {{url}}/alunos-projetos/1

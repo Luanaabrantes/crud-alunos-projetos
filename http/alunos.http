@@ -1,0 +1,30 @@
+@url = http://localhost:3000
+
+### Listar alunos
+GET {{url}}/alunos
+
+### Buscar aluno por ID
+GET {{url}}/alunos/1
+
+### Criar aluno
+POST {{url}}/alunos
+Content-Type: application/json
+
+{
+  "nome": "Luana Abrantes",
+  "email": "luana@email.com",
+  "ra": "123456"
+}
+
+### Atualizar aluno
+PUT {{url}}/alunos/1
+Content-Type: application/json
+
+{
+  "nome": "Luana Abrantes Atualizada",
+  "email": "luana.atualizada@email.com",
+  "ra": "123456"
+}
+
+### Deletar aluno
+DELETE {{url}}/alunos/1

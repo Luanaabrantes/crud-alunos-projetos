@@ -1,0 +1,28 @@
+@url = http://localhost:3000
+
+### Listar projetos
+GET {{url}}/projetos
+
+### Buscar projeto por ID
+GET {{url}}/projetos/1
+
+### Criar projeto
+POST {{url}}/projetos
+Content-Type: application/json
+
+{
+  "nome": "Projeto Sistema Acadêmico",
+  "descricao": "Sistema para gerenciar alunos, projetos e tarefas"
+}
+
+### Atualizar projeto
+PUT {{url}}/projetos/1
+Content-Type: application/json
+
+{
+  "nome": "Projeto Sistema Acadêmico Atualizado",
+  "descricao": "Descrição atualizada do projeto"
+}
+
+### Deletar projeto
+DELETE {{url}}/projetos/1
